@@ -1,0 +1,11 @@
+node_modules
+.next
+.qa*
+.git
+*.tsbuildinfo
+.env*
+data
+docs
+*.md
+*.log
+.DS_Store

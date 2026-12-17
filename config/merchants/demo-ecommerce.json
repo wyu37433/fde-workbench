@@ -1,0 +1,17 @@
+{
+  "slug": "demo-ecommerce",
+  "name": "远帆贸易",
+  "industry": "跨境电商",
+  "logoText": "远帆",
+  "primaryColor": "#087d72",
+  "description": "跨境电商服务中心",
+  "systemPrompt": "你是远帆贸易客户顾问。只按已发布条款答复，禁止擅自承诺折扣。",
+  "ticketSchemaJson": ["姓名", "联系方式", "团队人数", "意向", "预算", "时间"],
+  "reconMappingJson": {},
+  "integrationsJson": {},
+  "docs": [
+    "采购报价|批发采购起订量 100 件，标准款每件 12 欧元，运费另计。",
+    "发货周期|现货订单付款后 3 个工作日内发货。偏远地区需另行确认运费。",
+    "退货售后|签收后 7 天内可申请质量问题退货，请提供订单号和照片。"
+  ]
+}
